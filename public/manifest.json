@@ -1,0 +1,21 @@
+{
+  "name": "EcoGuard Environmental Monitor",
+  "short_name": "EcoGuard",
+  "description": "Sistem peringatan cerdas untuk memantau suhu, pH, dan kadar CO2.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#059669",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/5219/5219258.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/5219/5219258.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

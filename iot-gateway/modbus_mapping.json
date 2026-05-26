@@ -1,0 +1,32 @@
+{
+  "device_type": "USR-EG628 / USR-M300",
+  "description": "Mapping Register Modbus untuk Sensor AHU",
+  "registers": [
+    {
+      "name": "Temperature",
+      "address": "40001",
+      "type": "Holding Register",
+      "formula": "x / 10",
+      "unit": "°C"
+    },
+    {
+      "name": "Humidity",
+      "address": "40002",
+      "type": "Holding Register",
+      "formula": "x / 10",
+      "unit": "%"
+    },
+    {
+      "name": "Vibration",
+      "address": "40003",
+      "type": "Input Register",
+      "unit": "mm/s"
+    },
+    {
+      "name": "Smoke_Level",
+      "address": "40004",
+      "type": "Input Register",
+      "unit": "PPM"
+    }
+  ]
+}

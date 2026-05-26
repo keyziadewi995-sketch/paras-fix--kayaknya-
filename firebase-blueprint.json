@@ -1,0 +1,54 @@
+{
+  "entities": {
+    "Report": {
+      "title": "Eco Report",
+      "description": "Laporan penanganan kondisi parameter air",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "type": { "type": "string" },
+        "value": { "type": "string" },
+        "status": { "type": "string" },
+        "timestamp": { "type": "string", "format": "date-time" },
+        "workerId": { "type": "string" },
+        "notes": { "type": "string" }
+      },
+      "required": ["id", "type", "value", "status", "timestamp"]
+    },
+    "SensorData": {
+      "title": "Sensor Data Sample",
+      "description": "Sampel data sensor untuk histori",
+      "type": "object",
+      "properties": {
+        "temperature": { "type": "number" },
+        "ph": { "type": "number" },
+        "co2": { "type": "number" },
+        "timestamp": { "type": "string", "format": "date-time" },
+        "isHardwareFailure": { "type": "boolean" }
+      },
+      "required": ["temperature", "ph", "co2", "timestamp"]
+    }
+  },
+  "firestore": {
+    "/config/{configId}": {
+      "schema": {
+        "title": "System Configuration",
+        "type": "object",
+        "description": "Threshold settings and system-wide configs"
+      },
+      "description": "System-wide configuration documents"
+    },
+    "/sensor_data/{docId}": {
+      "schema": "SensorData",
+      "description": "Latest sensor readings and state"
+    },
+    "/reports/{reportId}": {
+      "schema": "Report",
+      "description": "Collection of all eco reports"
+    },
+    "/history/{sampleId}": {
+      "schema": "SensorData",
+      "description": "Historical time-series samples of sensor data"
+    }
+  }
+}

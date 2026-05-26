@@ -1,0 +1,14 @@
+{
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+  "tailwindCSS.includeLanguages": {
+    "plaintext": "ts",
+    "typescript": "ts",
+    "typescriptreact": "tsx"
+  },
+  "files.associations": {
+    "*.css": "tailwindcss"
+  }
+}

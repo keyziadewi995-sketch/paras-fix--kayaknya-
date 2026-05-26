@@ -1,0 +1,6 @@
+{
+  "name": "PARAS (Pantau Udara & System)",
+  "description": "Sistem peringatan cerdas untuk memantau suhu, kelembapan, CO2, dan kualitas udara ruangan dengan alarm otomatis.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}

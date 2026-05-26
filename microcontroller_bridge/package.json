@@ -1,0 +1,11 @@
+{
+  "name": "paras-iot-bridge",
+  "version": "1.0.0",
+  "description": "Bridge for M300 and EG628 Microcontrollers",
+  "main": "gateway.js",
+  "dependencies": {
+    "@dataconnect/generated": "file:src/dataconnect-generated",
+    "firebase": "^10.0.0",
+    "serialport": "^12.0.0"
+  }
+}
